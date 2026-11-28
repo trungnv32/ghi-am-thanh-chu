@@ -25,7 +25,7 @@ Vào mục **[Releases](../../releases/latest)** rồi chọn một trong hai b�
 
 - Windows 10 hoặc Windows 11, bản 64-bit.
 - 4 GB RAM trở lên.
-- Khoảng 600 MB chỗ trống.
+- Khoảng 1 GB chỗ trống.
 - Không cần card đồ hoạ rời.
 
 Cuộc họp 1 tiếng mất khoảng 5 đến 8 phút để chuyển thành chữ, tuỳ tốc độ máy.
